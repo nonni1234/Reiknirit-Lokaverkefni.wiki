@@ -1,1 +1,2 @@
-Welcome to the Reiknirit-Lokaverkefni wiki!
+## Jón Bjarki Gíslason
+Þetta er lokaverkefnið mitt

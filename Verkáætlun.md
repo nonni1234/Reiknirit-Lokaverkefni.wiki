@@ -1,10 +1,10 @@
 # Verkáætlun
-1. Setja upp base klasan
-2. Hanna 3 form klasana
-3. Hanna linked listan
-4. Láta linked listan virka með formunum
-5. Láta Flatarmal og Rummal skrifa út fallega
-6. Finishing touches (Kannski __str__ fall og þannig) 
+- [x] Setja upp base klasan
+- [x] Hanna 3 form klasana
+- [ ] Hanna linked listan
+- [ ] Láta linked listan virka með formunum
+- [ ] Láta Flatarmal og Rummal skrifa út fallega
+- [ ] Finishing touches (Kannski __str__ fall og þannig) 
 
 
 # Plan:

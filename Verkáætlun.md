@@ -15,15 +15,15 @@
 - Rummal()
 
 ## Kula:
-- Flatarmal(): 4*π*r^2
-- Rummal(): 4/3*π*r^3
+- Flatarmal(): 4\*π\*r^2
+- Rummal(): 4/3\*π\*r^3
 
 ## Keila:
 - height(h): float
-- Flatarmal(): π*r*(r+h^2+r^2)
-- Rummal(): π*r^2*h/3
+- Flatarmal(): π\*r\*(r+h^2+r^2)
+- Rummal(): π\*r^2\*h/3
 
 ## Sivalningur:
 - height(h): float
-- Flatarmal(): 2*π*r*h+2*π*r^2
-- Rummal(): π*r^2*h
+- Flatarmal(): 2\*π\*r\*h+2\*π\*r^2
+- Rummal(): π\*r^2\*h

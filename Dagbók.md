@@ -7,3 +7,8 @@
 - Breytti um hugmynd fyrir verkefnið
 - Skrifaði verkáætlun
 - Kláraði að setja upp grunninn fyrir alla klasa (Flatarmál og Rúmmál)
+
+### 3/12/2020
+- Linked listi virkar
+- Getur sótt stærstu form af ákveðri týpu með föllum
+- Lét allt skrifa út fallega

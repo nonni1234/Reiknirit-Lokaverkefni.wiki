@@ -5,8 +5,9 @@
 - [x] Láta linked listan virka með formunum
 - [x] Láta Flatarmal og Rummal skrifa út fallega
 - [x] Föll fyrir lista manip (sækja stærsta, o.fl)
-- [ ] Hanna valmynd
-
+- [x] Hanna valmynd
+- [x] Láta delete virka með indexes
+ 
 
 # Plan:
 
